@@ -1,0 +1,193 @@
+{
+  "meta": {
+    "title": "생활치트키",
+    "tagline": "생활이 조금 편해지는 꿀템만 골라 담았어요.",
+    "updatedAt": "2027-01-01",
+    "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받을 수 있습니다."
+  },
+  "categories": [
+    { "id": "all", "label": "전체" },
+    { "id": "winter", "label": "한파·방한" },
+    { "id": "desk", "label": "데스크·업무" },
+    { "id": "home", "label": "살림·정리" },
+    { "id": "appliance", "label": "가전·비교" }
+  ],
+  "items": [
+    {
+      "id": "hot-pack",
+      "category": "winter",
+      "emoji": "🔥",
+      "name": "일회용 핫팩 10매",
+      "summary": "가방에 몇 개 넣어 두면 한겨울 출근길이 한결 나아져요.",
+      "detail": "몇 천 원대 가성비 끝판왕. 영하로 떨어지는 날 가볍게 챙기기 좋고, 매일 오래 쓴다면 충전식이 더 경제적이에요.",
+      "price": "몇 천 원대",
+      "search": "핫팩 10매",
+      "link": ""
+    },
+    {
+      "id": "rechargeable-hand-warmer",
+      "category": "winter",
+      "emoji": "⚡",
+      "name": "충전식 손난로",
+      "summary": "한 번 충전하면 하루 종일 품에 넣고 다닐 수 있어요.",
+      "detail": "일회용보다 초기 비용은 있지만 매일 쓴다면 금방 본전이에요. 보조배터리 겸용 제품도 많아요.",
+      "price": "1~3만 원대",
+      "search": "충전식 손난로",
+      "link": ""
+    },
+    {
+      "id": "window-seal-kit",
+      "category": "winter",
+      "emoji": "🪟",
+      "name": "문풍지 · 뽁뽁이 세트",
+      "summary": "1~2만 원으로 창가로 새는 찬바람을 막아요.",
+      "detail": "문풍지는 창틀 틈새에, 뽁뽁이는 유리면에 붙이는 용도예요. 붙이기 전에 창틀을 닦아 두면 잘 떨어지지 않아요.",
+      "price": "1~2만 원대",
+      "search": "문풍지 뽁뽁이",
+      "link": ""
+    },
+    {
+      "id": "fleece-socks",
+      "category": "winter",
+      "emoji": "🧦",
+      "name": "기모 양말",
+      "summary": "발만 따뜻해도 온몸이 덜 추워요.",
+      "detail": "두꺼운 것 하나보다 얇은 기모 양말을 겹쳐 신는 게 실용적이에요. 신발은 반 사이즈 여유 있게 고르세요.",
+      "price": "5천~1만 원대",
+      "search": "기모 양말",
+      "link": ""
+    },
+    {
+      "id": "under-desk-heater",
+      "category": "desk",
+      "emoji": "♨️",
+      "name": "사무실 전기 발난로",
+      "summary": "책상 밑 발 시린 8시간, 전기요금보다 더 아까워요.",
+      "detail": "책상 아래 넣는 저소음 제품이 좋아요. 발만 데우는 용도로 쓰고, 퇴근할 때 전원은 꼭 끄세요.",
+      "price": "2~5만 원대",
+      "search": "사무실 발난로",
+      "link": ""
+    },
+    {
+      "id": "wrist-rest",
+      "category": "desk",
+      "emoji": "⌨️",
+      "name": "키보드 손목받침대",
+      "summary": "손목이 아프면 바꿔야 할 건 키보드보다 받침대부터예요.",
+      "detail": "키보드 높이와 두께에 맞는 제품을 골라야 해요. 젤 타입은 쿠션감, 메모리폼은 지지력 쪽이에요.",
+      "price": "1~3만 원대",
+      "search": "키보드 손목받침대",
+      "link": ""
+    },
+    {
+      "id": "power-bank",
+      "category": "desk",
+      "emoji": "🔋",
+      "name": "보조배터리 20000mAh (PD)",
+      "summary": "출근길·외근·콘센트 없는 회의실을 위한 필수품.",
+      "detail": "PD 20W 이상이면 폰이 빨리 차요. 20000mAh는 무거워서 가방에 넣고 다닐 때가 많다면 10000mAh도 좋은 선택이에요.",
+      "price": "3~5만 원대",
+      "search": "보조배터리 20000 PD",
+      "link": ""
+    },
+    {
+      "id": "weekly-diary",
+      "category": "desk",
+      "emoji": "📔",
+      "name": "2027 위클리 다이어리",
+      "summary": "앱보다 종이가 덜 흐트러져요. 새해 첫 주에 바로 시작.",
+      "detail": "매일 페이지가 필요 없다면 위클리(주간)가 직장인에게 제일 무난해요. 한 달에 몇 번꼴로 꺼내 쓰는 사람에게 딱이에요.",
+      "price": "1~2만 원대",
+      "search": "2027 다이어리 위클리",
+      "link": ""
+    },
+    {
+      "id": "desk-tray",
+      "category": "desk",
+      "emoji": "🗂️",
+      "name": "데스크 정리 트레이",
+      "summary": "펜·충전기·이어폰을 한 칸에 모아 두면 책상이 바로 정리돼요.",
+      "detail": "'일단 아무 데나' 두는 습관이 사라져요. 칸이 나뉜 제품을 고르고, 책상과 비슷한 톤이면 더 깔끔해 보여요.",
+      "price": "1~2만 원대",
+      "search": "데스크 정리 트레이",
+      "link": ""
+    },
+    {
+      "id": "dryer-sheets",
+      "category": "home",
+      "emoji": "🧺",
+      "name": "건조기 시트 100매",
+      "summary": "빨래 널고 개는 순서를 하나 줄여 줘요.",
+      "detail": "건조기를 쓰는 집이라면 특히. 정전기와 구김을 줄이는 데 쓰는 제품이에요. 100매 한 상자면 몇 달 가요.",
+      "price": "1~2만 원대",
+      "search": "건조기 시트 100매",
+      "link": ""
+    },
+    {
+      "id": "folding-storage-box",
+      "category": "home",
+      "emoji": "📦",
+      "name": "접이식 수납함",
+      "summary": "쓸 때만 펴 쓰고, 안 쓰면 접어요.",
+      "detail": "서랍·베란다에 칸만 맞춰 둬도 찾는 시간이 줄어요. 패브릭은 가볍고, PP 접이식은 습한 곳에 좋아요.",
+      "price": "1~2만 원대",
+      "search": "접이식 수납함",
+      "link": ""
+    },
+    {
+      "id": "nitrile-gloves",
+      "category": "home",
+      "emoji": "🧤",
+      "name": "니트릴 장갑 100매",
+      "summary": "설거지·청소할 때 끼고 벗으면 손이 덜 건조해져요.",
+      "detail": "1박스면 몇 달 가요. 음식을 만질 때 쓰는 용도라면 식품용 표시가 있는 제품을 고르세요.",
+      "price": "1~2만 원대",
+      "search": "니트릴 장갑 100매",
+      "link": ""
+    },
+    {
+      "id": "kitchen-timer",
+      "category": "home",
+      "emoji": "⏱️",
+      "name": "주방 디지털 타이머",
+      "summary": "폰 타이머는 알림 보다 딴짓하게 되니까 따로 두는 게 나아요.",
+      "detail": "25분 집중·5분 휴식 같은 뽀모도로에 쓰기 좋아요. 자석 백으로 냉장고에 붙여 두면 편해요.",
+      "price": "5천~1.5만 원대",
+      "search": "주방 타이머 디지털",
+      "link": ""
+    },
+    {
+      "id": "ultrasonic-humidifier",
+      "category": "appliance",
+      "emoji": "💧",
+      "name": "초음파 가습기 (5L 이상)",
+      "summary": "조용하고 저렴한 대신 물때 관리가 포인트예요.",
+      "detail": "매일 물을 갈고 주 1~2회 세척해야 해요. 물통이 크면 자주 채울 필요가 없어요.",
+      "price": "2~5만 원대",
+      "search": "초음파 가습기 5L",
+      "link": ""
+    },
+    {
+      "id": "evaporative-humidifier",
+      "category": "appliance",
+      "emoji": "🌬️",
+      "name": "기화식 가습기",
+      "summary": "물을 날려 보내는 방식이라 흰가루가 적어요.",
+      "detail": "대신 소음이 조금 있어요. 침실에 둘 거라면 저소음 표기를 확인해 보세요.",
+      "price": "5~12만 원대",
+      "search": "기화식 가습기",
+      "link": ""
+    },
+    {
+      "id": "steam-humidifier",
+      "category": "appliance",
+      "emoji": "🫖",
+      "name": "가열식 가습기",
+      "summary": "끓여서 보내는 방식이라 위생 관리가 제일 깔끔해요.",
+      "detail": "대신 전기요금이 더 나가요. 습도계를 같이 두고 40~60%를 맞추면 좋아요.",
+      "price": "8~20만 원대",
+      "search": "가열식 가습기",
+      "link": ""
+    }
+  ]
+}

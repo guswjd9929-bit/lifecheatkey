@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>생활치트키 — 생활이 편해지는 꿀템 모음</title>
+  <meta name="description" content="생활이 조금 편해지는 꿀템을 스펙·리뷰·가격으로 비교해 모아 둔 생활치트키 꿀템 모음입니다.">
+  <meta name="theme-color" content="#0E2238">
+  <meta property="og:title" content="생활치트키 — 생활이 편해지는 꿀템 모음">
+  <meta property="og:description" content="생활이 조금 편해지는 꿀템만 골라 담았어요.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div id="app">
+    <!-- 쿠팡파트너스 대가성 문구 · 상단 고정 -->
+    <aside class="disclosure-bar" id="disclosureBar" role="note" aria-label="쿠팡 파트너스 대가성 안내">
+      <p>이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받을 수 있습니다.</p>
+    </aside>
+
+    <header class="hero">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M14 2 5 13.5h5.5L9 22l9-11.5h-5.5L14 2Z" fill="#0E2238"/></svg>
+        </span>
+        <div class="brand-text">
+          <p class="eyebrow">LIFE CHEAT KEY</p>
+          <h1>생활치트키</h1>
+        </div>
+      </div>
+      <p class="tagline">생활이 조금 편해지는 꿀템만 골라 담았어요.</p>
+      <p class="sub">스펙·리뷰·가격을 비교한 생활 아이템 큐레이션.</p>
+      <div class="hero-meta">
+        <span class="meta-pill"><span class="meta-dot" aria-hidden="true"></span>이번 주 꿀템 <strong id="totalCount">16</strong>개</span>
+        <span class="meta-pill">저장해 두고 꺼내 쓰기</span>
+      </div>
+    </header>
+
+    <nav class="chips-wrap" aria-label="카테고리 필터">
+      <div class="chips" id="chips" role="group" aria-label="카테고리 선택"></div>
+    </nav>
+
+    <div class="list-head">
+      <h2 id="listTitle">전체 꿀템</h2>
+      <span class="updated" id="updatedAt">업데이트 중…</span>
+    </div>
+
+    <main>
+      <section class="grid" id="grid" aria-label="꿀템 목록">
+        <!-- 로딩 스켈레톤 (app.js가 items.json을 읽어 교체) -->
+        <div class="card skeleton" aria-hidden="true">
+          <div class="sk-row">
+            <span class="sk sk-icon"></span>
+            <span class="sk-lines"><span class="sk sk-line sk-line--sm"></span><span class="sk sk-line sk-line--lg"></span></span>
+          </div>
+          <span class="sk sk-line sk-line--full"></span>
+          <span class="sk sk-box"></span>
+        </div>
+        <div class="card skeleton" aria-hidden="true">
+          <div class="sk-row">
+            <span class="sk sk-icon"></span>
+            <span class="sk-lines"><span class="sk sk-line sk-line--sm"></span><span class="sk sk-line sk-line--lg"></span></span>
+          </div>
+          <span class="sk sk-line sk-line--full"></span>
+          <span class="sk sk-box"></span>
+        </div>
+        <div class="card skeleton" aria-hidden="true">
+          <div class="sk-row">
+            <span class="sk sk-icon"></span>
+            <span class="sk-lines"><span class="sk sk-line sk-line--sm"></span><span class="sk sk-line sk-line--lg"></span></span>
+          </div>
+          <span class="sk sk-line sk-line--full"></span>
+          <span class="sk sk-box"></span>
+        </div>
+      </section>
+    </main>
+
+    <p class="sr-only" id="liveStatus" aria-live="polite"></p>
+
+    <noscript>
+      <div class="state-card">
+        <p class="state-title">목록을 보려면 자바스크립트를 켜 주세요.</p>
+        <p class="state-desc">이 페이지는 꿀템 목록을 items.json에서 불러와 보여 줍니다.</p>
+      </div>
+    </noscript>
+
+    <footer class="footer">
+      <div class="footer-brand">
+        <span class="footer-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M14 2 5 13.5h5.5L9 22l9-11.5h-5.5L14 2Z" fill="#0E2238"/></svg>
+        </span>
+        <span>생활치트키</span>
+      </div>
+      <p class="footer-note">가격대는 대략적인 시세이며, 판매처 상황에 따라 달라질 수 있어요.<br>제휴 링크는 순차적으로 업데이트됩니다.</p>
+      <p class="footer-disclosure">이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받을 수 있습니다.</p>
+      <p class="copyright">© 2027 생활치트키</p>
+    </footer>
+  </div>
+</body>
+</html>
